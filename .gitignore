@@ -15,3 +15,6 @@ keystore.jks
 *.iml
 .DS_Store
 local.properties
+
+# Copias de seguridad (zip para Drive)
+*.zip
