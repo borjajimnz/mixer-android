@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#07070B</item>
+        <item name="android:colorBackground">#07070B</item>
+        <item name="android:statusBarColor">#07070B</item>
+        <item name="android:navigationBarColor">#07070B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#00E5C0</item>
+        <item name="android:colorPrimary">#00E5C0</item>
+        <item name="android:colorPrimaryDark">#07070B</item>
+        <item name="android:colorControlActivated">#00E5C0</item>
+        <item name="android:colorControlHighlight">#3300E5C0</item>
+        <item name="android:colorEdgeEffect">#00E5C0</item>
+        <item name="android:textColorPrimary">#F3F5FA</item>
+        <item name="android:textColorSecondary">#8C93A8</item>
+        <item name="android:alertDialogTheme">@style/DarkDialog</item>
+        <item name="android:datePickerDialogTheme">@style/DarkDialog</item>
+        <item name="android:timePickerDialogTheme">@style/DarkDialog</item>
+    </style>
+
+    <style name="DarkDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">#14141C</item>
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="android:textColorPrimary">#F3F5FA</item>
+        <item name="android:textColorSecondary">#8C93A8</item>
+        <item name="android:textColorAlertDialogListItem">#F3F5FA</item>
+        <item name="android:colorAccent">#00E5C0</item>
+        <item name="android:colorControlActivated">#00E5C0</item>
+        <item name="android:colorControlHighlight">#3300E5C0</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowMinWidthMajor">88%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+    </style>
+
+    <style name="SheetAnim">
+        <item name="android:windowEnterAnimation">@anim/sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/sheet_out</item>
+    </style>
+</resources>

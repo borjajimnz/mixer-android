@@ -1,0 +1,17 @@
+# Salida de compilación (se genera con build.sh)
+build/
+*.apk
+*.idsig
+
+# Clave de firma: no se sube. Guardar una copia aparte; si se pierde,
+# los APK nuevos ya no se podrán instalar encima de los anteriores.
+keystore.jks
+
+# Adjuntos del chat (fotos/capturas que no forman parte del proyecto)
+.libra/adjuntos/
+
+# Editor / sistema
+.idea/
+*.iml
+.DS_Store
+local.properties
